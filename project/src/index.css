@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--portfolio-accent-1: #22d3ee;
+	--portfolio-accent-2: #8b5cf6;
+	--portfolio-bg-tint: rgba(34, 211, 238, 0.12);
+}
+
+[data-theme='neon'] {
+	--portfolio-accent-1: #22d3ee;
+	--portfolio-accent-2: #a855f7;
+	--portfolio-bg-tint: rgba(34, 211, 238, 0.12);
+}
+
+[data-theme='sunset'] {
+	--portfolio-accent-1: #fb923c;
+	--portfolio-accent-2: #ef4444;
+	--portfolio-bg-tint: rgba(251, 146, 60, 0.12);
+}
+
+[data-theme='oceanic'] {
+	--portfolio-accent-1: #2dd4bf;
+	--portfolio-accent-2: #0ea5e9;
+	--portfolio-bg-tint: rgba(45, 212, 191, 0.12);
+}
+
+[data-theme='forest'] {
+	--portfolio-accent-1: #4ade80;
+	--portfolio-accent-2: #22c55e;
+	--portfolio-bg-tint: rgba(74, 222, 128, 0.12);
+}
+
+body {
+	font-family: 'Space Grotesk', 'Outfit', sans-serif;
+	background-image: radial-gradient(circle at 15% 10%, var(--portfolio-bg-tint), transparent 30%);
+}
+
+.font-brand {
+	font-family: 'Space Grotesk', 'Outfit', sans-serif;
+}
